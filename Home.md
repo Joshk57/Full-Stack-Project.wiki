@@ -6,3 +6,4 @@ Welcome to the Full-Stack-Project wiki!
 <li>Sample State</li>
 <li>Frontend Routes and Components</li>
 <li>Backend Routes</li>
+</ul>
