@@ -1,5 +1,9 @@
 Welcome to the Full-Stack-Project wiki!
+# FSP Design Docs
+[Full-Stack-Project Live]()
 
+* Feature List
+* Database Schema
 <ul>
 <li>MVP List</li>
 <li>Database Schema</li>
