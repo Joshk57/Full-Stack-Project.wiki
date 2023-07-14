@@ -8,6 +8,24 @@
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in 
 
+## 3. Listings (2 Days)
+
+* Users can view listings of air bnb homes/rooms available to rent
+* Users are able to filter through the options depending on their preferences
+
+## 4. Reservations (2 Days)
+
+* Logged in users are able to make reservations to a home/room but only for the days that the place is available
+
+## 5. Locations (2 Days)
+
+* Users can look up places by their location
+
+## 6. Reviews (2 Days)
+
+* Logged in users can leave reviews and read other peoples' reviews
+
+## 7. Production README (2 Days)
 
 ...
 
