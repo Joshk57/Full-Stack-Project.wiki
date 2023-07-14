@@ -4,3 +4,6 @@ Welcome to the Full-Stack-Project wiki!
 
 * [Feature List](Feature-List)
 * [Database Schema](Schema)
+* [Sample State](Sample-State)
+* [Frontend routes and components](Frontend-routes)
+* [Backend routes](Backend-routes)
