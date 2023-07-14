@@ -4,10 +4,8 @@ Welcome to the Full-Stack-Project wiki!
 
 * [Feature List](Feature-List)
 * [Database Schema](Schema)
-<ul>
-<li>MVP List</li>
-<li>Database Schema</li>
-<li>Sample State</li>
-<li>Frontend Routes and Components</li>
-<li>Backend Routes</li>
-</ul>
+* [Listings](Listings)
+* [Reservations](Reservations)
+* [Locations](Locations)
+* [Reviews](Reviews)
+* [Production README](Production-README)
