@@ -29,8 +29,8 @@
 | `address`      | string    | not null, unique               |
 | `city`         | string    | not null, indexed              |
 | `state`        | string    | not null, indexed              |
-| `num_bedrooms` | bigint    | not null                       |
-| `num_bathroom` | bigint    | not null                       |
+| `num_bedrooms` | integer   | not null                       |
+| `num_bathroom` | integer   | not null                       |
 | `price`        | float     | not null                       |
 | `created at`   | datetime  | not null                       |
 | `updated at`   | datetime  | not null                       |
@@ -55,9 +55,28 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
-* indexed on `reserverId`
-* indexed on `listingId`
+* index on `reserverId`
+* index on `listingId`
 * `reserverId` references `users`
 * `listingId` references `listings`
 * belongs to `reserver`
 * belongs to 'listings`
+
+## `reviews`
+
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | bigint    | not null, primary key |
+| `reviewerId` | bigint    | not null, foreign key |
+| `listingId`  | bigint    | not null, foreign key |
+| `body`       | text      | not null              |
+| `rating`     | integer   | not null              |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
+
+* index on `reviewerId`
+* index on `listingId`
+* `reviewerId` references `users`
+* `listingId` references `listings`
+* `belongs to reviewer`
+* `belongs to listings`
