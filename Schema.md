@@ -40,3 +40,5 @@
 * index on `state`
 * `hostId` references `users`
 * `belongs_to host`
+* `has_many reservers`
+* `has_many reviews`
