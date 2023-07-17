@@ -17,3 +17,20 @@
 * `has_many listings`
 * `has_many reservations`
 * `has_many reviews`
+
+## `listings`
+
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| `id`           | bigint    | not null, primary key          |
+| `hostId`       | bigint    | not null, indexed, foreign key |
+| `name`         | string    | not null                       |
+| `description`  | text      | not null                       |
+| `address`      | string    | not null, unique               |
+| `city`         | string    | not null                       |
+| `state`        | string    | not null                       |
+| `num_bedrooms` | bigint    | not null                       |
+| `num_bathroom` | bigint    | not null                       |
+| `price`        | float     | not null                       |
+| `created at`   | datetime  | not null                       |
+| `updated at`   | datetime  | not null                       |
