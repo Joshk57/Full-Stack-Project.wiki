@@ -27,10 +27,16 @@
 | `name`         | string    | not null                       |
 | `description`  | text      | not null                       |
 | `address`      | string    | not null, unique               |
-| `city`         | string    | not null                       |
-| `state`        | string    | not null                       |
+| `city`         | string    | not null, indexed              |
+| `state`        | string    | not null, indexed              |
 | `num_bedrooms` | bigint    | not null                       |
 | `num_bathroom` | bigint    | not null                       |
 | `price`        | float     | not null                       |
 | `created at`   | datetime  | not null                       |
 | `updated at`   | datetime  | not null                       |
+
+* index on `hostId`
+* index on `city`
+* index on `state`
+* `hostId` references `users`
+* `belongs_to host`
