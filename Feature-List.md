@@ -25,7 +25,7 @@
 
 * Logged in users can leave reviews and read other peoples' reviews
 
-## 7. Production README (2 Days)
+## 7. Production README (0.5 Days)
 
 
 ...
