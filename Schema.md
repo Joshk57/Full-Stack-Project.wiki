@@ -42,3 +42,22 @@
 * `belongs_to host`
 * `has_many reservers`
 * `has_many reviews`
+
+## `reservations`
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | bigint    | not null, primary key          |
+| `reserverId` | bigint    | not null, indexed, foreign key |
+| `listingId`  | bigint    | not null, indexed, foreign key |
+| `startDate`  | datetime  | not null                       |
+| `endDate`    | datetime  | not null                       |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* indexed on `reserverId`
+* indexed on `listingId`
+* `reserverId` references `users`
+* `listingId` references `listings`
+* belongs to `reserver`
+* belongs to 'listings`
