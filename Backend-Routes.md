@@ -7,8 +7,8 @@
 ### `users`
 * `GET /api/users/:id` - returns a user
 * `POST /api/users` - sign up form
-* `PATCH /api/users/:id` - edit a user
-* `DELETE /api/users/:id` - delete a user
+* `PATCH /api/users/:id` - edits a user
+* `DELETE /api/users/:id` - deletess a user
 
 ### `session`
 * `GET /api/session` - restore session
