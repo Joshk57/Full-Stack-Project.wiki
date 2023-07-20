@@ -69,12 +69,12 @@
         ui: {
             loading: true/false,
             modal: true/false
-        },
-        errors: {
-            login: ["Incorrect email and/or password"],
-            listingForm: ["Fill out all required fields"],
-            reviewForm: ["Provide a rating", "Body cannot be blank"]
         }
+    },
+    errors: {
+        login: ["Incorrect email and/or password"],
+        listingForm: ["Fill out all required fields"],
+        reviewForm: ["Provide a rating", "Body cannot be blank"]
     },
     session: { currentUserId: 1}
 }
