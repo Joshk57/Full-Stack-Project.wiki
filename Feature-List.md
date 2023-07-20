@@ -32,5 +32,5 @@
 
 ### Bonus
 
-* 1. A search function that allows you to look up listings.
-* 2. Users or hosts can create a profile in which other people can view and leave reviews on.
+* A search function that allows you to look up listings.
+* Users or hosts can create a profile in which other people can view and leave reviews on.
