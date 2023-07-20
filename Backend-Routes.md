@@ -23,14 +23,14 @@
 * `DELETE /api/listings/:id` - deletes a listing
 
 ### `reservations`
-* `GET /api/users/reservations` - returns all reservations
+* `GET /api/users/:usersId/reservations` - returns all reservations
 * `GET /api/reservations/:id` - returns a reservation
 * `POST /api/reservations` - creates a reservation
 * `PATCH /api/reservations/:id` - edits a reservation
 * `DELETE /api/reservations/:id` - deletes a reservation
 
 ### `reviews`
-* `GET /api/listings/reviews` - returns all reviews
+* `GET /api/listings/:listingsId/reviews` - returns all reviews
 * `POST /api/reviews` - creates a review
 * `PATCH /api/reviews/:id` - edits a review
 * `DELETE /api/reviews/:id` - deletes a review
