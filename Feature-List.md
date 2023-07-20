@@ -1,5 +1,7 @@
 # Feature List
 
+"FULL STACK PROJECT NAME" is a website in which people can look for places to stay either short term or long term.
+
 ## 1. Hosting on Render (0.5 Day)
 
 ## 2. New account creation, login, and guest/demo login (2 Days)
