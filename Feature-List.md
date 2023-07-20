@@ -8,12 +8,12 @@
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in 
 
-## 3. Listings (2 Days)
+## 3. Listings - CRUD (2 Days)
 
 * Users can view listings of air bnb homes/rooms available to rent
 * Users are able to filter through the options depending on their preferences
 
-## 4. Reservations (2 Days)
+## 4. Reservations - CRUD (2 Days)
 
 * Logged in users are able to make reservations to a home/room but only for the days that the place is available
 
@@ -21,7 +21,7 @@
 
 * Users can look up places by their location
 
-## 6. Reviews (2 Days)
+## 6. Reviews - CRUD (2 Days)
 
 * Logged in users can leave reviews and read other peoples' reviews
 
@@ -32,4 +32,5 @@
 
 ### Bonus
 
-## 1. 
+* 1. A search function that allows you to look up listings.
+* 2. Users or hosts can create a profile in which other people can view and leave reviews on.
