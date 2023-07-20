@@ -5,20 +5,20 @@
         users: {
             1: {
                 id: 1,
-                first_name: 'Joshua',
-                last_name: 'Kim',
+                firstName: 'Joshua',
+                lastName: 'Kim',
                 email: 'Josh@gmail.com'
             },
             2: {
                 id: 2,
-                first_name: 'Bob',
-                last_name: 'Smith',
+                firstName: 'Bob',
+                lastName: 'Smith',
                 email: 'Bob@gmail.com'
             },
             3: {
                 id: 3,
-                first_name: 'John',
-                last_name: 'Richardson',
+                firstName: 'John',
+                lastName: 'Richardson',
                 email: 'John@gmail.com'
             }
         },
@@ -31,8 +31,8 @@
                 address: '',
                 city: 'Miami',
                 state: 'Florida',
-                num_bedrooms: 4,
-                num_bathrooms: 2,
+                numBedrooms: 4,
+                numBathrooms: 2,
                 price: 100
             },
             2: {
@@ -43,8 +43,8 @@
                 address: '',
                 city: 'Brooklyn',
                 state: 'New York',
-                num_bedrooms: 1,
-                num_bathrooms: 1,
+                numBedrooms: 1,
+                numBathrooms: 1,
                 price: 60
             }
         },
